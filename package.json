@@ -1,0 +1,9 @@
+{
+  "name": "openclaw-line1",
+  "version": "1.0.0",
+  "description": "LINE Bot using OpenClaw",
+  "scripts": {
+    "start": "npx openclaw gateway"
+  },
+  "dependencies": {}
+}
